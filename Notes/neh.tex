@@ -163,41 +163,38 @@ results in $A = 4 m^2 \times 4\pi$, i.e.
 
 \subsection{Trapped surfaces} \label{s:neh:trapped_surfaces}
 
-If there exists some natural concept of \emph{outer}/\emph{inner} region with respect
-to $\Hor$, for
-instance the outer region being the one having some asymptotically flat end,
-and if the transverse null normals $\w{k}$ to cross-sections point to the inner region, then
-the property $\theta_{(\wl)}=0$ means that any cross-section $\Sp$ of the
-non-expanding horizon $\Hor$ is a
-\defin{marginally outer trapped surface}\index{marginally!outer trapped surface}\index{trapped!surface!marginally outer --}
-(often abridged as \defin{MOTS}\index{MOTS}). This definition is due to
-Hawking \cite{Hawki73}, an
-\defin{outer trapped surface}\index{outer!trapped surface}\index{trapped!surface!outer --}
-would be one for which $\theta_{(\wl)}\leq 0$.
+The defining property $\theta_{(\wl)} = 0$ of a non-expanding horizon
+is related to the concept of \emph{trapped surface} introduced by
+Penrose \cite{Penro65}.
 
-\begin{figure}
-\centerline{\includegraphics[width=0.36\textwidth]{neh_trapped_surf.pdf}\ \qquad \
-\includegraphics[width=0.52\textwidth]{neh_untrapped_surf.pdf}
-}
-\caption[]{\label{f:neh:trapped_surf} \footnotesize
-Trapped surface (left): $\delta A^{(\wl)}_\varepsilon  < \delta A$
-and untrapped surface (right): $\delta A^{(\wl)}_\varepsilon  > \delta A$,
-both surfaces having $\delta A^{(\w{k})}_\varepsilon  < \delta A$.
-}
-\end{figure}
-
-
-The MOTS definition is related to, but distinct from, the definition of a
-marginally trapped surface by Penrose \cite{Penro65}: a $(n-2)$-dimensional
-submanifold $\Sp$ of $\M$ is a \defin{trapped surface}\index{trapped!surface}
+\begin{tdef}{trapped surfaces}{neh:trapped_surf}
+A $(n-2)$-dimensional
+submanifold $\Sp$ of a $n$-dimensional spacetime $(\M,\w{g})$ ($n\geq 3$)
+is called a \defin{trapped surface}\index{trapped!surface}
  iff (i) $\Sp$ is
-closed (i.e. compact without boundary), (ii) $\Sp$ is spacelike and (iii)
-the two systems of null geodesics emerging orthogonally from $\Sp$ towards the future
-converge locally at $\Sp$, i.e. they have negative expansions:
+closed (i.e. compact without boundary), (ii) $\Sp$ is spacelike, so that at each point
+of $\Sp$ there are exactly two null directions normal to $\Sp$, along
+two future-directed null vectors, $\wl$ and $\w{k}$ say (cf. Fig.~\ref{f:def:TS_ortho})
+and (iii) the two systems of null geodesics emerging from $\Sp$ towards the future along $\wl$ and $\w{k}$
+either both converge locally on all $\Sp$, in which case $\Sp$ is called a
+\defin{future-trapped surface}\index{future!trapped surface}\index{trapped!surface!future --},
+or both diverge locally on all $\Sp$, in which case $\Sp$ is called a
+\defin{past-trapped surface}\index{past!trapped surface}\index{trapped!surface!past --}.
+Condition (iii) is equivalent to the product of the expansions of $\Sp$ along $\wl$ and $\w{k}$
+being everywhere positive:
 \be \label{e:neh:def_trapped_surf}
-    \theta_{(\wl)} < 0 \quad\mbox{and}\quad \theta_{(\w{k})} < 0 ,
+    \theta_{(\wl)} \theta_{(\w{k})} > 0 ,
 \ee
-where the expansion along $\w{k}$ is defined in the same way as that along
+with
+\be
+   \theta_{(\wl)} < 0 \quad\mbox{and}\quad \theta_{(\w{k})} < 0
+\ee
+for a future-trapped surface and
+\be
+   \theta_{(\wl)} > 0 \quad\mbox{and}\quad \theta_{(\w{k})} > 0
+\ee
+for a past-trapped surface.
+In these relations, the expansion of $\Sp$ along $\w{k}$ is defined in the same way as that along
 $\wl$ [cf. Eq.~(\ref{e:def:theta_l_all})]:
 \be \label{e:neh:expansion_k}
     \theta_{(\w{k})} := \lim_{\varepsilon\rightarrow 0} \frac{1}{\varepsilon}
@@ -209,8 +206,53 @@ $\wl$ [cf. Eq.~(\ref{e:def:theta_l_all})]:
 $\delta A^{(\w{k})}_\varepsilon$ being the area of the surface element
 that is deduced from the surface element of area $\delta A$ on $\Sp$ by the
 Lie dragging along $\w{k}$ by a parameter $\varepsilon$ (cf. Fig.~\ref{f:neh:trapped_surf}).
-The limit case $\theta_{(\wl)} = 0$ and $\theta_{(\w{k})}<0$ correspond
-to the so-called \defin{marginally trapped surface}\index{marginally!trapped surface}\index{trapped!surface!marginally --}.
+
+A \defin{marginally trapped surface}\index{marginally!trapped surface}\index{trapped!surface!marginally --}
+is a spacelike closed $(n-2)$-dimensional submanifold $\Sp$ for which the expansion along one of the two
+null normals, $\wl$ say, is everywhere vanishing: $\theta_{(\wl)} = 0$.
+\end{tdef}
+
+\begin{figure}
+\centerline{\includegraphics[width=0.36\textwidth]{neh_trapped_surf.pdf}\ \qquad \
+\includegraphics[width=0.52\textwidth]{neh_untrapped_surf.pdf}
+}
+\caption[]{\label{f:neh:trapped_surf} \footnotesize
+Future-trapped surface (left) and untrapped surface (right);
+both surfaces have $\delta A^{(\w{k})}_\varepsilon  < \delta A$
+(or equivalently $\theta_{(\w{k})}<0$) but the future-trapped one
+has $\delta A^{(\wl)}_\varepsilon  < \delta A$ ($\theta_{(\wl)}<0$),
+while the untrapped one has $\delta A^{(\wl)}_\varepsilon  > \delta A$
+($\theta_{(\wl)}>0$).
+}
+\end{figure}
+
+\begin{remark} \label{r:neh:marginally_trapped}
+A marginally trapped surface corresponds to the saturation of the
+trapped surface inequality \eqref{e:neh:def_trapped_surf}. This saturation is achieved with $\theta_{(\wl)} = 0$, whatever the sign of $\theta_{(\w{k})}$, which is not even enforced to be constant over $\Sp$.
+One can naturally define a
+\defin{marginally future-trapped surface}\index{marginally!future-trapped surface}\index{trapped!surface!marginally future --} by the conditions $\theta_{(\wl)} = 0$
+and $\theta_{(\w{k})} < 0$ and a
+\defin{marginally past-trapped surface}\index{marginally!past-trapped surface}\index{trapped!surface!marginally past --} by the
+conditions $\theta_{(\wl)} = 0$ and $\theta_{(\w{k})} > 0$. Notice then that a marginally trapped surface
+$\Sp$ is not necessarily a marginally future-trapped surface or a marginally past-trapped one, since $\theta_{(\w{k})}$ can take any value on $\Sp$. Actually, a marginally trapped surface corresponds to the
+concept of \defin{marginally outer trapped surface}\index{marginally!outer trapped surface}\index{trapped!surface!marginally outer --}
+(often abridged as \defin{MOTS}\index{MOTS}) introduced by Hawking \cite{Hawki73,HawkiE73}:
+a MOTS is a marginally trapped surface for which the null normal $\wl$ can be qualified
+as ``outer'' for it is pointing towards some ``exterior'' region of $\Sp$ when this concept
+is meaningful; for instance $\wl$ is pointing towards some asymptotically flat end of $\M$.
+Notice that some authors, e.g. \cite{Jaram13}, are using the terminology MOTS
+irrespective of the ``outer'' aspect, i.e. in exactly the same meaning as a marginally trapped surface
+defined here.
+\end{remark}
+
+\begin{remark}
+In the original definition by Penrose \cite{Penro65}, used by many authors after him (e.g. \cite{HawkiE73,Wald84}), a \emph{trapped surface} is a future-trapped surface of Definition~\ref{d:neh:trapped_surf}. The derived concept of \emph{marginally trapped surface} corresponds then
+to that of \emph{marginally future-trapped surface} as defined in Remark~\ref{r:neh:marginally_trapped}
+and should not be confused with the \emph{marginally trapped surface} of Definition~\ref{d:neh:trapped_surf},
+which is more general. We actually follow Ashtekar \& Krishnan \cite{AshteK25} for the terminology \emph{marginally trapped surface} and Senovilla \& Garfinkle \cite{SenovG15} for the terminologies
+\emph{future-trapped surface} and {past-trapped surface}.
+\end{remark}
+
 In flat spacetime (Minkowski), given any closed spacelike surface,
 one has $\theta_{(\wl)} > 0$ and $\theta_{(\w{k})} < 0$ (cf. Fig.~\ref{f:neh:trapped_surf} right), so there is no trapped surface. We shall discuss trapped surfaces in more
 detail in Sec.~\ref{s:loc:trapped_surf}.
