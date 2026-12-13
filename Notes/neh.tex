@@ -184,15 +184,23 @@ or both diverge locally on all $\Sp$, in which case $\Sp$ is called a
 Condition (iii) is equivalent to the product of the expansions of $\Sp$ along $\wl$ and $\w{k}$
 being everywhere positive:
 \be \label{e:neh:def_trapped_surf}
-    \theta_{(\wl)} \theta_{(\w{k})} > 0 ,
+   \forall p\in \Sp,\quad  \left. \theta_{(\wl)} \right| _p \left. \theta_{(\w{k})} \right| _p > 0 ,
 \ee
-with
-\be
-   \theta_{(\wl)} < 0 \quad\mbox{and}\quad \theta_{(\w{k})} < 0
+with\footnote{We assume that $\Sp$ and all fields are smooth, hence $\theta_{(\wl)}$ and
+$\theta_{(\w{k})}$ are continuous over $\Sp$ and \eqref{e:neh:def_trapped_surf} implies
+that $\theta_{(\wl)}$ (resp. $\theta_{(\w{k})}$) keeps the same sign on $\Sp$ (otherwise it would
+have to vanish somewhere, which would break \eqref{e:neh:def_trapped_surf}). It follows that
+that \eqref{e:neh:def_trapped_surf}
+is equivalent to [\eqref{e:neh:def_future_trapped_surf} or \eqref{e:neh:def_past_trapped_surf}].
+}
+\be \label{e:neh:def_future_trapped_surf}
+   \forall p\in \Sp,\quad  \left. \theta_{(\wl)} \right| _p < 0 \quad\mbox{and}\quad
+   \left. \theta_{(\w{k})} \right| _p < 0
 \ee
 for a future-trapped surface and
-\be
-   \theta_{(\wl)} > 0 \quad\mbox{and}\quad \theta_{(\w{k})} > 0
+\be \label{e:neh:def_past_trapped_surf}
+  \forall p\in \Sp,\quad  \left. \theta_{(\wl)} \right| _p > 0 \quad\mbox{and}\quad
+   \left. \theta_{(\w{k})} \right| _p > 0
 \ee
 for a past-trapped surface.
 In these relations, the expansion of $\Sp$ along $\w{k}$ is defined in the same way as that along
@@ -211,6 +219,11 @@ Lie dragging along $\w{k}$ by a parameter $\varepsilon$ (cf. Fig.~\ref{f:neh:tra
 A \defin{marginally trapped surface}\index{marginally!trapped surface}\index{trapped!surface!marginally --}
 is a spacelike closed $(n-2)$-dimensional submanifold $\Sp$ for which the expansion along one of the two
 null normals, $\wl$ say, is everywhere vanishing: $\theta_{(\wl)} = 0$.
+A \defin{marginally future-trapped surface}\index{marginally!future-trapped surface}\index{trapped!surface!marginally future --}
+(resp. \defin{marginally past-trapped surface}\index{marginally!past-trapped surface}\index{trapped!surface!marginally past --})
+is a marginally trapped surface for which $\theta_{(\wl)} = 0$
+and $\theta_{(\w{k})} < 0$
+(resp. $\theta_{(\wl)} = 0$ and $\theta_{(\w{k})} > 0$) everywhere.
 \end{tdef}
 
 \begin{figure}
@@ -227,15 +240,12 @@ while the untrapped one has $\delta A^{(\wl)}_\varepsilon  > \delta A$
 }
 \end{figure}
 
-\begin{remark} \label{r:neh:marginally_trapped}
+\begin{remark}
 A marginally trapped surface corresponds to the saturation of the
 trapped surface inequality \eqref{e:neh:def_trapped_surf}. This saturation is achieved with $\theta_{(\wl)} = 0$, whatever the sign of $\theta_{(\w{k})}$, which is not even enforced to be constant over $\Sp$.
-One can naturally define a
-\defin{marginally future-trapped surface}\index{marginally!future-trapped surface}\index{trapped!surface!marginally future --} by the conditions $\theta_{(\wl)} = 0$
-and $\theta_{(\w{k})} < 0$ and a
-\defin{marginally past-trapped surface}\index{marginally!past-trapped surface}\index{trapped!surface!marginally past --} by the
-conditions $\theta_{(\wl)} = 0$ and $\theta_{(\w{k})} > 0$. Notice then that a marginally trapped surface
-$\Sp$ is not necessarily a marginally future-trapped surface or a marginally past-trapped one, since $\theta_{(\w{k})}$ can take any value on $\Sp$. Actually, a marginally trapped surface corresponds to the
+Hence a marginally trapped surface
+$\Sp$ is not necessarily a marginally future-trapped surface or a marginally past-trapped one.
+Actually, a marginally trapped surface corresponds to the
 concept of \defin{marginally outer trapped surface}\index{marginally!outer trapped surface}\index{trapped!surface!marginally outer --}
 (often abridged as \defin{MOTS}\index{MOTS}) introduced by Hawking \cite{Hawki73,HawkiE73}:
 a MOTS is a marginally trapped surface for which the null normal $\wl$ can be qualified
@@ -250,52 +260,58 @@ trapped surface.
 
 \begin{remark}
 In Penrose's orginal definition \cite{Penro65}, used by many authors after him (e.g. \cite{HawkiE73,Wald84}), \emph{trapped surface} stands for the \emph{future-trapped surface} of Definition~\ref{d:neh:trapped_surf}. The derived concept of \emph{marginally trapped surface} corresponds then
-to that of \emph{marginally future-trapped surface} as defined in Remark~\ref{r:neh:marginally_trapped}
+to that of \emph{marginally future-trapped surface}
 and should not be confused with the \emph{marginally trapped surface} of Definition~\ref{d:neh:trapped_surf},
 which is more general. In Definition~\ref{d:neh:trapped_surf}, we actually follow Ashtekar \& Krishnan \cite{AshteK25} for the terminology \emph{marginally trapped surface} and Senovilla \& Garfinkle \cite{SenovG15} for the terminologies
 \emph{future-trapped surface} and \emph{past-trapped surface}.
 \end{remark}
 
-\begin{remark}
-The qualifier \emph{future} in \emph{future-trapped surface} comes from the fact that generically a singularity
-occurs in the future of a future-trapped surface, as we shall see in Sec.~\ref{s:loc:trapped_singular}.
-Reciprocally, a singularity must have occured in the past of a \emph{past-trapped surface}.
-The prototype of such a singularity is the Big-Bang singularity, which makes past-trapped surfaces more relevant
-in a cosmological context than in a black hole one. Another example of occurence of a past singularity
+The qualifier \emph{future} in \emph{future-trapped surface} comes from the fact that a singularity
+generically occurs in the future of a future-trapped surface, as we shall see in Sec.~\ref{s:loc:trapped_singular}.
+Reciprocally, a singularity must have occured in the past of any \emph{past-trapped surface}.
+The prototype of such a singularity is the Big-Bang singularity, which makes past-trapped surfaces relevant
+in a cosmological context. Another example of occurence of a past singularity
 is the curvature singularity inside the white hole region of the extended Schwarzschild spacetime
+discussed in Example~\ref{x:glo:Schwatz_white_hole} on p.~\pageref{x:glo:Schwatz_white_hole}; actually all
+the 2-spheres $(t,r) = \mathrm{const}$ in the white hole region are past-trapped surfaces, while all the
+2-spheres $(t,r) = \mathrm{const}$ in the black hole region are future-trapped ones.
 
-\end{remark}
+We shall discuss trapped surfaces in more detail in Sec.~\ref{s:loc:trapped_surf}. Here let us note
+that is no trapped surface in flat spacetime (Minkowski) \cite{MarsS03}, so that trapped surfaces can
+be considered as manifestations of strong gravity.
 
-In flat spacetime (Minkowski), given any closed spacelike surface,
-one has $\theta_{(\wl)} > 0$ and $\theta_{(\w{k})} < 0$ (cf. Fig.~\ref{f:neh:trapped_surf} right), so there is no trapped surface. We shall discuss trapped surfaces in more
-detail in Sec.~\ref{s:loc:trapped_surf}.
-
-Cross-sections of a non-expanding horizon are usually marginally trapped surfaces
-(cf. the example below).
-However, there exist some pathological situations for
-which $\theta_{(\w{k})} > 0$ at some points of $\Sp$ \cite{GerocH82}.
+It follows immediately from Definitions~\ref{d:neh:NEH} and \ref{d:neh:trapped_surf} that
+\begin{tprop}{cross-sections of a non-expanding horizon as marginally trapped surfaces}{}
+All cross-sections of a non-expanding horizon are marginally trapped surfaces.
+\end{tprop}
 
 \begin{texample}{marginally trapped surfaces on the Schwarzschild horizon}{}
 Let us consider a cross-section $\Sp$ of the Schwarzschild horizon as
 defined in Example~\ref{x:def:Schw_hor4}.
 Computing $q^{\mu\nu} \nabla_\mu k_\nu$ from the components $k_\nu$
-given by (\ref{e:def:l_k_forms_Schw_hor}), we get (cf. the notebook~\ref{s:sam:Schwarz_hor} for
-the computation) $\theta_{(\w{k})} = - (r+2m)/r^2$.
+given by (\ref{e:def:l_k_forms_Schw_hor}), we get (cf. the notebook~\ref{s:sam:Schwarz_hor}) $\theta_{(\w{k})} = - (r+2m)/r^2$.
 In particular, on $\Sp$ ($r=2m$), $\theta_{(\w{k})}  = - 1/m$.
 Hence $\theta_{(\w{k})} < 0$. Since we had already $\theta_{(\wl)}=0$
 [cf. Eq.~(\ref{e:def:theta_Schw_hor})], we conclude that $\Sp$ is a
-marginally trapped surface. This could also have been inferred from
+marginally future-trapped surface. This could also have been inferred from
 Fig.~\ref{f:def:Schw_hor_lk}, since according to the metric
 (\ref{e:def:q_Schw_hor}), the area of the cross-sections of $\Hor$
 is nothing but $4\pi r^2$ and $\w{k}$ points to decreasing values of $r$, while, on $\Hor$,
 $\wl$ points to a fixed value of $r$.
 \end{texample}
 
+As the above example illustrates,
+cross-sections of a non-expanding horizon are usually marginally future-trapped surfaces.
+However, there exist some pathological situations for
+which $\theta_{(\w{k})} > 0$ at some points of the cross-section \cite{GerocH82}.
+
+
+
 \subsection{Vanishing of the deformation rate tensor}
 
 If $\Hor$ is a non-expanding horizon, we may set $\theta_{(\wl)}=0$
-in the null Raychaudhuri equation (\ref{e:def:null_Raychaud_Ricci}); it reduces then
-to
+in the null Raychaudhuri equation (\ref{e:def:null_Raychaud_Ricci});
+it then reduces to
 \be \label{e:neh:null_Raychaud_theta_zero}
     \sigma_{ab} \sigma^{ab} + \w{R}(\wl, \wl) = 0 ,
 \ee
