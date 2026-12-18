@@ -141,9 +141,10 @@ However, $\Sp$ fails to be a trapped surface for it is not compact. Truncating t
 would not help, because this would make $\Sp$ a manifold with boundary and hence not a closed one.
 \end{texample}
 
-It can be shown that no trapped surface exist in Minkowski spacetime and more generally
+Actually, it can be shown that no trapped surface exist in Minkowski spacetime and more generally
 in any spacetime that is \emph{strictly stationary} \cite{MarsS03}, i.e. a stationary spacetime
 whose Killing vector is everywhere timelike (cf. Definition~\ref{d:sta:stationary}).
+In this respect, trapped surfaces are a good quasi-local indicator of a strong gravitational field.
 
 It is worth noticing that some (peculiar) black hole spacetimes
 do not contain any future-trapped surface in the strict sense ($\theta_{(\w{k})} < 0$ and $\theta_{(\wl)} < 0$), but only \emph{marginally future-trapped surfaces}\index{marginally!future-trapped surface}\index{trapped!surface!marginally future --} ($\theta_{(\w{k})} < 0$ and $\theta_{(\wl)} = 0$).
@@ -807,4 +808,40 @@ it is still considered today as the best singularity theorem.
 
 \section{Quasi-local horizons}
 
+\subsection{Definitions}
+
+We have seen in Sec.~\ref{s:loc:trapped_surf} that trapped surfaces are quasi-local indicators of
+a strong gravitational field, so strong that under rather generic hypotheses, a singularity may occur
+in the future of them. Given that trapped surfaces exist in the black hole interior, but not in the
+exterior, of standard solutions (e.g. Examples~\ref{x:loc:trapped_surf_Schwarz},
+\ref{x:loc:trapped_surf_OS} and \ref{x:loc:trapped_surf_Vaidya}), a quasi-local proxy for the black hole boundary could be a hypersurface formed by \emph{marginally trapped surfaces}
+(cf. Definition~\ref{d:neh:trapped_surf}). This motivates the following definition
+\cite{AshteK25}:
+
+\begin{tdef}{quasi-local horizon}{loc:QLH}
+In a $n$-dimensional spacetime $(\M,\w{g})$ ($n\geq 3$), a
+\defin{quasi-local horizon} $\Hor$ is a hypersurface of $\M$ --- i.e. a $(n-1)$-dimensional submanifold of $\M$ ---
+that admits a (smooth) foliation by marginally trapped surfaces: there exists a 1-parameter family $(\Sp_t)_{t\in \R}$ of non-intersecting spacelike closed $(n-2)$-dimensional submanifolds of $\M$ such that
+the expansion of each $\Sp_t$ along one of the two null directions normal to $\Sp_t$, $\wl$ say, vanishes identically:
+\be
+    \theta_{(\wl)} = 0
+\ee
+(cf. Definition~\ref{d:neh:trapped_surf} of a \emph{marginally trapped surface}) and
+\be
+     \Hor = \bigcup_{t\in\R} \Sp_t .
+\ee
+\end{tdef}
+
+This definition generalizes that of non-expanding horizons:
+
+\begin{tprop}{non-expanding horizons as quasi-local horizons}{}
+Any non-expanding horizon is a quasi-local horizon.
+\end{tprop}
+
+\begin{proof}
+Let $\Hor$ be a non-expanding horizon and
+$(\Sp_t)_{t\in \R}$ be a foliation of $\Hor$ by a 1-parameter family of cross-sections.
+By Property~\ref{p:neh:cross_mts}, each $\Sp_t$ is a marginally trapped surface, so
+that Definition~\ref{d:loc:QLH} is fulfilled.
+\end{proof}
 
